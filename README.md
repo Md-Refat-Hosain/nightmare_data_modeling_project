@@ -58,14 +58,16 @@ A **Power BI** business intelligence solution refactoring a chaotic, 20+ table r
 
 ## Step-by-Step Refactoring Walkthrough
 
-* **Stage 1 — Dimension Consolidation:** Customer and geography flattening (`Screenshot 2026-12-09 at 10.01.57 PM.png`) and surrogate-key cleanup (`Screenshot 2026-12-10 at 10.24.55 AM.png`).<br>
-* **Stage 2 — Multi-Fact Expansion:** Connecting `fact_sales`, `fact_inventory`, `fact_campaign_spend`, and `fact_promotion_coverage` around shared dimensions (`Screenshot 2026-12-11 at 11.58.28 AM.png`).<br>
-* **Stage 3 — Final Constellation & Date Role-Playing:** Wiring `dim_date` and `fact_order_process` into the complete constellation (`Screenshot 2026-12-13 at 6.03.49 PM.png`).
+* **Stage 1 — Dimension Consolidation:** Customer and geography flattening and surrogate-key cleanup 
+<p align="center">
+  <img src="images/dim_customer_creation.jpg" width = "70%" height="400">
+</p><br>
 
-## Step-by-Step Refactoring Walkthrough
+* **Stage 2 — Multi-Fact Expansion:** Connecting `fact_sales`, `fact_inventory`, `fact_campaign_spend`, and `fact_promotion_coverage` around shared dimensions
+* <p align="center">
+  <img src="images/galaxy_schema.jpg" width = "70%" height="400">
+</p> <br>
 
-* **Stage 1 — Dimension Consolidation:** Customer and geography flattening (`Screenshot 2026-12-09 at 10.01.57 PM.png`) and surrogate-key cleanup (`Screenshot 2026-12-10 at 10.24.55 AM.png`).<br>
-* **Stage 2 — Multi-Fact Expansion:** Connecting `fact_sales`, `fact_inventory`, `fact_campaign_spend`, and `fact_promotion_coverage` around shared dimensions (`Screenshot 2026-12-11 at 11.58.28 AM.png`).<br>
 * **Stage 3 — Final Constellation & Date Role-Playing:** Wiring `dim_date` and `fact_order_process` into the complete constellation (`Screenshot 2026-12-13 at 6.03.49 PM.png`).
 
 
