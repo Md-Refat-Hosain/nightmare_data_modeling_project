@@ -60,16 +60,19 @@ A **Power BI** business intelligence solution refactoring a chaotic, 20+ table r
 
 * **Stage 1 — Dimension Consolidation:** Customer and geography flattening and surrogate-key cleanup 
 <p align="center">
-  <img src="images/dim_customer_creation.jpg" width = "70%" height="400">
+  <img src="images/dim_customer_creation.jpg" width = "60%" height="400">
 </p><br>
 
 * **Stage 2 — Multi-Fact Expansion:** Connecting `fact_sales`, `fact_inventory`, `fact_campaign_spend`, and `fact_promotion_coverage` around shared dimensions
 * <p align="center">
-  <img src="images/galaxy_schema.jpg" width = "70%" height="400">
+  <img src="images/4 fact_table & dimension created.png" width = "60%" height="400">
 </p> <br>
 
-* **Stage 3 — Final Constellation & Date Role-Playing:** Wiring `dim_date` and `fact_order_process` into the complete constellation (`Screenshot 2026-12-13 at 6.03.49 PM.png`).
+* **Stage 3 — Final Constellation & Date Role-Playing:** Wiring `dim_date` and `fact_order_process` into the complete constellation 
 
+<p align="center">
+  <img src="images/4 fact_table & dimension created.png" width = "70%" height="400">
+</p> <br>
 
 ## Dynamic Row-Level Security (RLS)
 
