@@ -71,15 +71,18 @@ A **Power BI** business intelligence solution refactoring a chaotic, 20+ table r
 * **Stage 3 — Final Constellation & Date Role-Playing:** Wiring `dim_date` and `fact_order_process` into the complete constellation 
 
 <p align="center">
-  <img src="images/4 fact_table & dimension created.png" width = "70%" height="400">
+  <img src="images/4 fact_table & dimension created.jpg" width = "70%" height="400">
 </p> <br>
 
 ## Dynamic Row-Level Security (RLS)
 
 
-Regional Access DAX rule in a ```dax fenced code block:
+Regional Access DAX rule in a ```[region] = LOOKUPVALUE(security[Region], security[UserEmail], USERPRINCIPALNAME()): ```
 
-[region] = LOOKUPVALUE(security[Region], security[UserEmail], USERPRINCIPALNAME())
+<p align="center">
+  <img src="images/row_level_security.jpg" width = "70%" height="400">
+</p> <br>
+
 
 ## Roadmap
 
